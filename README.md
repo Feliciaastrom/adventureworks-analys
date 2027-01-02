@@ -26,11 +26,7 @@ adventureworks-analys/
 
 ## Innehåll i analysen
 
-- Analys 1 - Försäljning per produktkategori:** Summerar `LineTotal` per kategori med `LEFT JOIN` och stapeldiagram.
-- Analys 2 – Försäljning per månad:** Grupperar försäljning på år och månad kronologiskt med linjediagram.
-- Analys 3 – Försäljning och kunder per region:** Jämför `SUM(LineTotal)` och `COUNT(DISTINCT CustomerID)` per region.
-- Kontroller:** Korskontrollerar totalsumman mot `Sales.SalesOrderDetail` samt verifierar kundantal och orderrader i ett stickprov (t.ex. Canada).
-- ** VG-del:** Återanvändbar parametriserad rapportfunktion, jämförelse mellan två perioder (inklusive körfall med tom period) samt samlade kontroller mot total försäljning.
-
-## Säkerhet och versionshantering
-- `.venv/`, `__pycache__/` och eventuella `.env`-filer exkluderas via `.gitignore`.
+- Analys 1 - Försäljning per produktkategori: Summerar `LineTotal` per kategori med `LEFT JOIN` och stapeldiagram.
+- Analys 2 – Försäljning per månad: Grupperar försäljning på år och månad kronologiskt med linjediagram.
+- Analys 3 – Försäljning och kunder per region: Jämför `SUM(LineTotal)` och `COUNT(DISTINCT CustomerID)` per region.
+- Kontroll: Korskontrollerar totalsumman mot `Sales.SalesOrderDetail` och verifierar kundantal och orderrader
