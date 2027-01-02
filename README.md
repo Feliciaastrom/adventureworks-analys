@@ -4,11 +4,11 @@ Analys mot databasen `AdventureWorks2025` där SQL används för att hämta och 
 ## Struktur
 
 adventureworks-analys/
- notebooks/
-    adventureworks.ipynb   # Huvudnotebook med analyser
-    data/                  # Separata SQL-frågor
-    .gitignore
-    README.md
+ - notebooks/
+     - adventureworks.ipynb   # Huvudnotebook med analyser
+    - data/                  # Separata SQL-frågor
+    - .gitignore
+    - README.md
 
 ## Förutsättningar
 
@@ -24,7 +24,7 @@ adventureworks-analys/
 3. Kör notebooken uppifrån och ner. Vid SQL-inloggning ska du ange lösenordet dolt via `getpass`.
 4. Verifiera att anslutningstestet skriver ut `Ansluten till databasen AdventureWorks2025` och att samtliga tabeller, diagram och kontrollutskrifter körs utan fel.
 
-## Innehåll i analysen
+## Innehåll
 
 - Analys 1 - Försäljning per produktkategori: Summerar `LineTotal` per kategori med `LEFT JOIN` och stapeldiagram.
 - Analys 2 – Försäljning per månad: Grupperar försäljning på år och månad kronologiskt med linjediagram.
